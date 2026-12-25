@@ -28,10 +28,9 @@ jobs:
           test -s public/manifest.webmanifest
           test -s public/sw.js
           test -s public/icon-192.png
+          cp v2/index.html public/index.html
       - name: Configure Pages
         uses: actions/configure-pages@v5
-        with:
-          enablement: true
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:
