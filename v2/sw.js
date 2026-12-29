@@ -1,4 +1,4 @@
-const CACHE_NAME = "windows-master-v2-1";
+const CACHE_NAME = "windows-master-v2-2";
 const BASE = new URL("./", self.location).pathname;
 const SHELL = [BASE, BASE + "manifest.webmanifest", BASE + "icon-192.png"];
 self.addEventListener("install", event => {
